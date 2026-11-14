@@ -53,14 +53,19 @@ flowchart LR
 SourceGenius-Share/
 ├── START-HERE.bat              # One-click Windows turnkey launcher & health verifier
 ├── README.txt                  # Simple plain-text operator instructions
-├── extension/                  # Complete Manifest V3 extension ready for Chrome
+├── extension/                  # Complete Manifest V3 extension (v7.1.54) ready for Chrome
 │   ├── manifest.json
 │   ├── background.js
 │   ├── sidepanel.html
-│   └── sidepanel.js
-├── scraper/                    # Local Python brand reader daemon & stealth drivers
-│   ├── brand_reader.py
-│   └── requirements.txt
+│   ├── sidepanel.js
+│   ├── stealth.js
+│   ├── watchdog.js
+│   └── icons/
+├── scraper/                    # Local Node.js Playwright brand reader daemon
+│   ├── server.js
+│   ├── package.json
+│   └── start.bat
+├── test/                       # Automated unit & manifest verification tests
 ├── .gitignore                  # Package and artifact exclusions
 └── LICENSE                     # Open-source MIT License
 ```
@@ -101,7 +106,7 @@ Copyright (c) 2024-2026 **Kamran Ashraf**.
 *AI Systems Architect • Computational Physical Chemist • Automation Pioneer*
 
 [![Developer Profile](https://img.shields.io/badge/GitHub-Kamran5H-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Kamran5H)
-[![Developer Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-00F2FE?style=flat-square&logo=vercel&logoColor=black)](https://kamran5h.github.io/Portfolio/)
+[![Developer Portfolio](https://img.shields.io/badge/Portfolio-Visit%20Website-00F2FE?style=flat-square&logo=vercel&logoColor=black)](https://kamranashraf.is-a.dev)
 [![Contact Email](https://img.shields.io/badge/Email-chkamran32b%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:chkamran32b@gmail.com)
 
 </div>
